@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Enzo",
+    "temp": 92,
+    "status": "Active"
+  },
+  {
+    "name": "Alex",
+    "temp": 105,
+    "status": "Discharged"
+  },
+  {
+    "name": "Liv",
+    "temp": 98,
+    "status": "Active"
+  }
+]
